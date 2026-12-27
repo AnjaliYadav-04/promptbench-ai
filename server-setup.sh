@@ -23,6 +23,6 @@ sudo apt-get update -y && sudo apt-get install -y git
 
 echo
 echo "Done. Log out and SSH back in (so the docker group applies), then:"
-echo "  git clone https://github.com/himanshu2285/PromptBench-AI.git && cd PromptBench-AI"
+echo "  git clone https://github.com/AnjaliYadav-04/promptbench-ai && cd PromptBench-AI"
 echo "  nano .env      # add POSTGRES_PASSWORD=... and GEMINI_API_KEY=..."
 echo "  docker compose -f docker-compose.prod.yml up -d --build"
